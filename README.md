@@ -2,11 +2,15 @@
 
 A growing collection of practical, installable Agent Skills.
 
+Keywords: Git weekly report, developer work summary, engineering activity report, multi-repository Git analysis, Chinese weekly report, Git 周报, 开发周报, 工作总结.
+
 ## Available skills
 
 ### git-weekly-report
 
 Scan local disks for Git repositories and turn recent commits and meaningful uncommitted work into a concise weekly report.
+
+适合需要根据多个本地 Git 仓库自动整理中文开发周报、工作总结或指定时间段研发记录的开发者。
 
 Highlights:
 
@@ -59,6 +63,28 @@ Custom roots:
 ```text
 Use git-weekly-report for D:\Code and E:\Projects only.
 ```
+
+## Example output
+
+```markdown
+## 本周工作
+
+### 船舶动态报告
+
+- 完成日报生成流程，支持按指定日期汇总船舶动态和异常信息。
+- 优化历史数据查询，减少重复请求并完善无数据场景提示。
+- 修复鉴权失效后的错误处理，避免将权限问题误判为业务异常。
+
+### 管理后台
+
+- 完成工具配置页面的交互调整，并补充关键字段校验。
+
+## 进行中
+
+- 报告生成服务存在未提交修改，仍需结合真实业务数据验证。
+```
+
+Reports are summarized from Git evidence instead of merely listing commits, file names, or lines changed. Uncommitted work is shown separately so unfinished changes are not presented as completed work.
 
 ## Compatibility
 
