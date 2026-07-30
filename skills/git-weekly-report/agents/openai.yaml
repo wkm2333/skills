@@ -1,0 +1,4 @@
+interface:
+  display_name: "Git Weekly Report"
+  short_description: "Scan local Git activity and write Chinese or English weekly reports"
+  default_prompt: "Use $git-weekly-report to scan my local Git repositories and generate this week's report."
