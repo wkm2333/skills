@@ -1,11 +1,20 @@
 ---
 name: structure-aware-coding
-description: Analyze and maintain codebase structure before and during implementation. Use whenever planning or implementing features, fixes, UI flows, services, APIs, or other code changes—especially before large batches of coding, when adding several related files, when a directory is becoming crowded, or when even a small change may reveal a better module boundary. Plan substantial changes before editing and continuously reassess file placement, folders, cohesion, and dependencies as code is added.
+description: Analyze and maintain file and module structure during active code implementation. Use before substantial multi-file coding, when adding related files for a feature or service, or when a small implementation may affect file placement, directory cohesion, module boundaries, or dependency direction. Do not use for code review, auditing existing diffs, Git-only operations, pure plan or specification analysis without implementation, text-only or config-only edits, or isolated fixes that do not add, move, or structurally reorganize code.
 ---
 
 # Structure-Aware Coding
 
 Keep structure decisions inside normal implementation instead of postponing them to a cleanup pass. Preserve established project conventions when they remain coherent; improve the touched area when new work exposes a clear structural problem.
+
+## Scope
+
+Use this skill only when code will be implemented in the current task.
+
+- Route defect, regression, security, and test-gap inspection to a code-review skill.
+- Handle commit, push, branch, and other Git-only work without this skill.
+- Do not activate for plan or specification analysis unless the same task proceeds into implementation or the user explicitly requests a structural design.
+- Do not activate for wording, prompt, documentation, or configuration edits unless they add or reorganize executable code modules.
 
 ## Workflow
 
@@ -31,7 +40,7 @@ For substantial work, decide the structure before writing business code. Briefly
 
 Keep this decision concise. Do not create blueprint, progress, architecture, or planning files unless the user requests them.
 
-For a small change, perform the same check silently at smaller depth. Do not invent a larger redesign when the existing placement remains clear.
+For a small implementation that adds or relocates code, perform the same check at smaller depth. Do not invent a larger redesign when the existing placement remains clear.
 
 ### 3. Choose placement by cohesion
 
@@ -82,4 +91,5 @@ Before completion:
 - Do not force Clean Architecture, DDD, monorepos, or a standard folder template without evidence that they fit.
 - Do not move files merely to make the tree look symmetrical.
 - Do not mix speculative refactoring with the requested feature.
+- Do not replace code review; structural fit is not evidence of behavioral correctness.
 - When a larger reorganization would materially expand scope or risk, explain it and ask before proceeding.

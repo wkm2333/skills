@@ -1,4 +1,4 @@
 interface:
   display_name: "Structure-Aware Coding"
-  short_description: "Plan code structure before and during implementation"
+  short_description: "Organize modules during active code implementation"
   default_prompt: "Use $structure-aware-coding to implement this change while keeping the project structure clear."

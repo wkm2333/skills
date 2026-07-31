@@ -36,6 +36,7 @@ Highlights:
 - Prevents crowded flat directories without creating excessive nesting
 - Preserves framework and project conventions when they remain clear
 - Keeps structural changes local and avoids unrelated refactors
+- Does not activate for code review, Git-only work, or plan analysis without implementation
 
 ## Install
 
