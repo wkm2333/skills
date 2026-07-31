@@ -1,6 +1,6 @@
 ---
 name: structure-aware-coding
-description: Analyze and maintain file and module structure during active code implementation. Use before substantial multi-file coding, when adding related files for a feature or service, or when a small implementation may affect file placement, directory cohesion, module boundaries, or dependency direction. Do not use for code review, auditing existing diffs, Git-only operations, pure plan or specification analysis without implementation, text-only or config-only edits, or isolated fixes that do not add, move, or structurally reorganize code.
+description: Analyze and maintain file and module structure during code implementation planning and active coding. Use when planning how confirmed requirements map to modules, folders, files, responsibilities, and dependency boundaries; before substantial multi-file coding; when adding related files for a feature or service; or when a small implementation may affect structural placement. Do not use for pure business or product requirement analysis, code review, auditing existing diffs, Git-only operations, text-only or config-only edits, or isolated fixes with no structural decision.
 ---
 
 # Structure-Aware Coding
@@ -9,11 +9,12 @@ Keep structure decisions inside normal implementation instead of postponing them
 
 ## Scope
 
-Use this skill only when code will be implemented in the current task.
+Use this skill for code implementation planning and active coding. A planning-only task is in scope when it asks how confirmed requirements should map to code structure, even if implementation happens later.
 
 - Route defect, regression, security, and test-gap inspection to a code-review skill.
 - Handle commit, push, branch, and other Git-only work without this skill.
-- Do not activate for plan or specification analysis unless the same task proceeds into implementation or the user explicitly requests a structural design.
+- Activate for implementation plans that decide modules, directories, files, responsibilities, interfaces, or dependency direction.
+- Do not activate for pure business requirements, product design, task scheduling, effort estimation, or specifications that do not require code-structure decisions.
 - Do not activate for wording, prompt, documentation, or configuration edits unless they add or reorganize executable code modules.
 
 ## Workflow
