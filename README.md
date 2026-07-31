@@ -2,7 +2,7 @@
 
 A growing collection of practical, installable Agent Skills.
 
-Keywords: Git weekly report, developer work summary, engineering activity report, multi-repository Git analysis, Chinese weekly report, Git 周报, 开发周报, 工作总结.
+Keywords: Git weekly report, developer work summary, engineering activity report, multi-repository Git analysis, structure-aware coding, code organization, project structure, feature-first architecture, Chinese weekly report, Git 周报, 开发周报, 工作总结, 代码结构, 目录组织.
 
 ## Available skills
 
@@ -22,12 +22,28 @@ Highlights:
 - Noise filtering for caches, generated files, IDE metadata, and nested repositories
 - Read-only Git inspection; no commits, pushes, or global Git configuration changes
 
+### structure-aware-coding
+
+Analyze codebase structure before substantial implementation and continuously reassess it while making changes.
+
+适合希望在大批量编码前先确定模块、目录和文件职责，并在每次小改动时动态判断是否需要整理局部结构的开发者。
+
+Highlights:
+
+- Plans the touched structure before large batches of business code
+- Performs a lightweight structure check even for small changes
+- Organizes by feature or domain when that improves cohesion
+- Prevents crowded flat directories without creating excessive nesting
+- Preserves framework and project conventions when they remain clear
+- Keeps structural changes local and avoids unrelated refactors
+
 ## Install
 
 Install one skill:
 
 ```bash
 npx skills add https://github.com/wkm2333/skills --skill git-weekly-report
+npx skills add https://github.com/wkm2333/skills --skill structure-aware-coding
 ```
 
 Install every skill in this repository:
@@ -62,6 +78,16 @@ Custom roots:
 
 ```text
 Use git-weekly-report for D:\Code and E:\Projects only.
+```
+
+Structure-aware implementation:
+
+```text
+Use structure-aware-coding to implement this feature. Decide the touched module structure before coding and keep reassessing it as files are added.
+```
+
+```text
+使用 structure-aware-coding 完成这个小改动，同时检查当前目录是否已经需要按功能整理。
 ```
 
 ## Example output
