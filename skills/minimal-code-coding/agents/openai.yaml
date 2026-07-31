@@ -1,0 +1,4 @@
+interface:
+  display_name: "Minimal Code Coding"
+  short_description: "Prevent unnecessary code and overengineering"
+  default_prompt: "Use $minimal-code-coding to implement this change with only necessary code."
